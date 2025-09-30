@@ -1,0 +1,151 @@
+<!doctype html>
+
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Cerita Viral — Berita & Kisah yang Bikin Heboh</title>
+  <meta name="description" content="Cerita Viral — kumpulan berita, kisah, dan konten yang sedang tren. Landing page bersih, cepat, dan siap pakai." />
+  <style>
+    :root{
+      --bg:#0f1724; --card:#071025; --accent:#ff3b30; --muted:#9aa4b2; --glass: rgba(255,255,255,0.03);
+      --radius:14px; font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:linear-gradient(180deg,var(--bg), #07101a);color:#e6f0f6;line-height:1.5}
+    .container{max-width:1100px;margin:36px auto;padding:22px}
+    header{display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{width:52px;height:52px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#ff7b6b);display:flex;align-items:center;justify-content:center;font-weight:800;color:#fff;font-size:18px}
+    nav a{color:var(--muted);text-decoration:none;margin-left:18px}
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:28px;align-items:center;margin-top:36px}
+    h1{font-size:clamp(28px,4.2vw,44px);margin:0 0 12px}
+    p.lead{color:var(--muted);margin:0 0 20px}
+    .cta{display:flex;gap:12px;flex-wrap:wrap}
+    .btn{padding:12px 18px;border-radius:12px;background:var(--accent);color:#fff;cursor:pointer;border:0;font-weight:700}
+    .btn.ghost{background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--muted)}
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));border-radius:var(--radius);padding:20px;box-shadow:0 8px 30px rgba(2,6,23,0.6);backdrop-filter: blur(6px)}
+    .features{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:28px}
+    .feature{padding:14px;border-radius:12px;background:var(--glass);border:1px solid rgba(255,255,255,0.02)}
+    .right-card{padding:20px}
+    form input, form textarea{width:100%;padding:10px;margin:8px 0;border-radius:10px;border:1px solid rgba(255,255,255,0.06);background:transparent;color:inherit}
+    footer{margin-top:40px;padding-top:20px;border-top:1px solid rgba(255,255,255,0.03);color:var(--muted);display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+    .trending{margin-top:18px;display:flex;flex-direction:column;gap:12px}
+    .story{padding:12px;border-radius:10px;background:linear-gradient(180deg, rgba(255,255,255,0.01), rgba(255,255,255,0.005));border:1px solid rgba(255,255,255,0.02)}
+    .story h4{margin:0 0 6px}
+    .meta{font-size:13px;color:var(--muted)}
+    @media (max-width:920px){ .hero{grid-template-columns:1fr; } .features{grid-template-columns:repeat(2,1fr)} .right-card{order: -1} }
+    @media (max-width:560px){ .features{grid-template-columns:1fr} nav{display:none} .container{padding:16px;margin:20px} }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">CV</div>
+        <div>
+          <strong>Cerita Viral</strong>
+          <div style="font-size:12px;color:var(--muted)">Berita • Kisah • Tren</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#trending">Trending</a>
+        <a href="#features">Tentang</a>
+        <a href="#contact">Kontak</a>
+      </nav>
+    </header><section class="hero">
+  <div>
+    <h1>Ikuti kisah yang lagi viral — cepat, tajam, dan menghibur</h1>
+    <p class="lead">Cerita Viral mengumpulkan berita, gosip, dan konten yang sedang ramai diperbincangkan. Ringkas, terpercaya, dan mudah dibagikan.</p>
+
+    <div class="cta">
+      <button class="btn" onclick="openContact()">Kirimi Kami Cerita</button>
+      <button class="btn ghost" onclick="scrollToSection('trending')">Lihat Trending</button>
+    </div>
+
+    <div class="features" id="features" style="margin-top:22px">
+      <div class="feature card">
+        <strong>Update Harian</strong>
+        <div style="color:var(--muted);font-size:14px">Ringkasan berita & highlight setiap hari.</div>
+      </div>
+      <div class="feature card">
+        <strong>Shareable</strong>
+        <div style="color:var(--muted);font-size:14px">Format yang mudah dibagikan ke sosial media.</div>
+      </div>
+      <div class="feature card">
+        <strong>Klarifikasi</strong>
+        <div style="color:var(--muted);font-size:14px">Fakta terverifikasi sebelum disiarkan ulang.</div>
+      </div>
+    </div>
+
+    <h3 id="trending" style="margin-top:22px">Trending sekarang</h3>
+    <div class="trending">
+      <div class="story card">
+        <h4>Viral: Aksi heroik warga selamatkan keluarga dari kebakaran</h4>
+        <div class="meta">2 jam lalu • Jakarta</div>
+        <p style="margin:8px 0 0;color:var(--muted);font-size:14px">Ringkasan singkat cerita viral ini — klik untuk baca selengkapnya di artikel.</p>
+      </div>
+      <div class="story card">
+        <h4>Challenge musik yang kembali jadi tren di TikTok</h4>
+        <div class="meta">5 jam lalu • Nasional</div>
+        <p style="margin:8px 0 0;color:var(--muted);font-size:14px">Kompilasi video terbaik dan bagaimana kamu bisa ikut.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="card right-card">
+    <h3 style="margin:0 0 8px">Kirim tip atau cerita</h3>
+    <p style="margin:0 0 10px;color:var(--muted)">Punya cerita viral? Kirim bukti/konfirmasi singkat — kami akan cek.</p>
+    <form id="contact" onsubmit="submitForm(event)">
+      <label>Nama</label>
+      <input type="text" id="name" placeholder="Nama atau nama samaran" required>
+      <label>Email atau WhatsApp</label>
+      <input type="text" id="contactinfo" placeholder="email@contoh.com / +62..." required>
+      <label>Link / Deskripsi singkat</label>
+      <textarea id="message" rows="4" placeholder="Tulis link, foto, atau deskripsi singkat..."></textarea>
+      <button class="btn" type="submit">Kirim Tip</button>
+    </form>
+    <div style="font-size:12px;color:var(--muted);margin-top:10px">Atau email: <a href="mailto:hello@ceritaviral.com" style="color:var(--accent)">hello@ceritaviral.com</a></div>
+  </div>
+</section>
+
+<section id="more" style="margin-top:30px">
+  <h2 style="margin:0 0 12px">Kategori populer</h2>
+  <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:12px">
+    <div class="card">
+      <h4 style="margin:0 0 6px">Kejadian</h4>
+      <div style="color:var(--muted)">Berita lokal dan nasional yang ramai dibicarakan.</div>
+    </div>
+    <div class="card">
+      <h4 style="margin:0 0 6px">Hiburan</h4>
+      <div style="color:var(--muted)">Seleb, musik, dan tren sosial media.</div>
+    </div>
+    <div class="card">
+      <h4 style="margin:0 0 6px">Tips & Opini</h4>
+      <div style="color:var(--muted)">Analisis singkat dan tips untuk pembaca.</div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div>© <span id="year"></span> Cerita Viral • All rights reserved</div>
+  <div>Follow: <span style="color:var(--muted)">@ceritaviral</span></div>
+</footer>
+
+  </div>  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    function scrollToSection(id){
+      document.getElementById(id).scrollIntoView({behavior:'smooth'});
+    }
+    function openContact(){ document.getElementById('contact').scrollIntoView({behavior:'smooth'}); document.getElementById('name').focus(); }
+    function submitForm(e){
+      e.preventDefault();
+      const name = document.getElementById('name').value.trim();
+      const contact = document.getElementById('contactinfo').value.trim();
+      const message = document.getElementById('message').value.trim();
+      const subject = encodeURIComponent('Tip dari '+name);
+      const body = encodeURIComponent('Nama: '+name+'\nKontak: '+contact+'\n\nDetail:\n'+message);
+      window.location.href = 'mailto:hello@ceritaviral.com?subject='+subject+'&body='+body;
+    }
+  </script></body>
+</html>
